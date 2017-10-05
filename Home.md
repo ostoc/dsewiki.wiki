@@ -7,33 +7,40 @@ Because Openshift is changing to Openshift 3. The migration is too much work, we
 [Previous Exam in German](ftp://ftp.ifsr.de/komplexpruef/)
 [Guide to Electives](https://www.dropbox.com/s/y5tey16un2ft3b4/electives.pdf?dl=0)
 
-# Mandatory courses
+# Mandatory Modules
+
+## Systems Engineering
 
 * [[System Engineering I]]
 * [[System Engineering II]]
+
+## Ubiquitous Systems
+
 * [[Distributed Systems]]
 * [[Mobile Communication and Computing]]
+
+## Transactional & Secure Platforms
 * [[Transactional Information Systems]]
 * [[Security and Cryptography I]]
+
+## System Design
 * [[Design Patterns and Frameworks]]
 
-# Elective courses
+# Elective Modules
 
 * [[Security and Cryptography II]]
 * [[Wireless Sensor Networks]]
 * [[Distributed Operating Systems]]
 * [[Component-based Software Engineering]]
 * [[Internet and Web Applications]]
-* [[Prediction and Estimation Techniques]]
+* [[Application Development for Mobile & Ubiquitous Computing]]
 * [[Foundations of Concurrent and Distributed Systems]]
+* [[Prediction and Estimation Techniques]]
 * [[Software Fault Tolerance]]
 * [[Microkernel-based Operating Systems]]
 * [[Real-Time Systems]]
-* [[Application Development for Mobile & Ubiquitous Computing]]
 * [[Principles of Dependable Systems]]
 * [[Foundations to Computational Logic]]
-* [[Advanced Topics in Systems Architecture]]
-* [[Advanced Topics in Distributed Systems]]
 
 # Master Thesis
 
