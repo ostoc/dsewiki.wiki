@@ -4,7 +4,7 @@ This wiki is related DSE study. You can find lecture notes, past exams, etc. her
 
 * [Modules and Courses](https://tu-dresden.de/ing/informatik/sya/se/master-dse/module-und-lehrveranstaltungen)
 * [Previous Exam in German](ftp://ftp.ifsr.de/komplexpruef/)
-* [Guide to Electives](https://www.dropbox.com/s/y5tey16un2ft3b4/electives.pdf?dl=0)
+* [Guide to Electives](https://github.com/ostoc/dsewiki/blob/master/files/Docs/electives.pdf)
 
 # Mandatory Modules
 
