@@ -1,16 +1,9 @@
-## Contact
 
-Prof. Dr. Christof Fetzer  *Lecturer*
 
-christof.fetzer#tu-dresden.de
+# Past Exams
 
-Irina Karadschow *Secretary*
+## SE2 Exam WS 2015/16
 
-se#mailbox.tu-dresden.de
-
-## Past Exams
-
-### SE2 Exam WS 2015/16
 1. How does MapReduce deal with stragglers.
     
     There was given a table with German States, population, City. You should describe with map/reduce tasks how one can make a table how many big cities does every state have. You don't have to write pseudo code. Just explain the input output.
@@ -39,20 +32,21 @@ se#mailbox.tu-dresden.de
 
 9. There was given a pre gel graph. The task was to say which vertexes would be inactive after superstep 1.
 
-### SE2 Exam WS 2014/15
+## SE2 Exam WS 2014/15
 
-#### MapReduce
+**MapReduce**
 
 * System model of MapReduce.
 * Steps in MapReduce, in terms of function.
 * A picture in the lecture of MapReduce in page50 in slides [1], the task is to fill out names of main components, operations and data format in each step.
 
-#### Chubby
+**Chubby**
 
 * What service does Chubby provide?
 * How to use Chubby to elect a master?
 
-#### P2P
+**P2P**
+
 * Give two main characteristics of P2P system.
 * Define consistent hashing.
 * How is searching performed in Gnutella?
