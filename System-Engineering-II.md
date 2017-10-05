@@ -1,5 +1,3 @@
-# System Engineering II
-
 ## Contact
 
 Prof. Dr. Christof Fetzer  *Lecturer*
