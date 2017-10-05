@@ -34,5 +34,5 @@ Because Openshift is changing to Openshift 3. The migration is too much work, we
 
 # Master Thesis
 
-[[Master Thesis Procedure]]
+* [[Master Thesis Procedure]]
 
