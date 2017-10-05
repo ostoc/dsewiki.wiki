@@ -69,31 +69,38 @@ The MAC.
 How does it work, i.e., in a communication diagram, who sends what to whom?
 
 Just draw the diagram with the sender and the recipient (and, optionally, the KDC) from the slides
-key\plaintext, MAC	H,0	H,1	T,0	T,1
-00	H		T	
-01	H			T
-10		H	T	
-11		H		T
+
+|key\plaintext, MAC|H,0|H,1|T,0|T,1|
+|------|-------|------|------|------|
+|00|H|-|T|-|	
+|01|H|-|-|T|
+|10|-|H|T|-|	
+|11|-|H|-|T|
+
 Explain the MAC table.
 
 The table is used to authenticate the plaintext message bit by bit. For one plaintext bit, you need two key bits. {H,0;H,1;T,0;T,1} are the possible plaintext-MAC code pairs that can be observed by the attacker, {00;01;10;11} are the key bits.
 Example: The attacker sees the plaintext H and MAC 0 (H,0 – the first column). He wants to manipulate the message; more precisely, he wants to change the plaintext to T. He knows the plaintext was H and the MAC was 0, so he looks at the table and sees the key could have been 00 or 01. Now, if the key had been 00, the corresponding MAC code for the changed plaintext would have to be 0, but, if the key had been 01, the corresponding MAC code would need to be 1. He has no idea about the correct MAC code being 0 or 1 -> that’s also why MACs are information-theoretic secure.
 What if someone does this?
 
-key\plaintext, MAC	H,0	H,1	T,0	T,1
-00	H			T
-01	H			T
-10		H	T	
-11		H		T
+|key\plaintext, MAC|H,0|H,1|T,0|T,1|
+|----|----|----|----|----|
+|00|H|-|-|T|
+|01|H|-|-|T|
+|10|-|H|T|-|	
+|11|-|H|-|T|
+
 Then it’s broken.
 
 How to fix it again?
 
-key\plaintext, MAC	H,0	H,1	T,0	T,1
-00	H			T
-01	H		T	
-10		H	T	
-11		H		T
+|key\plaintext, MAC|H,0|H,1|T,0|T,1|
+|----|----|----|----|----|
+|00|H|-|-|T|
+|01|H|-|T|-|	
+|10|-|H|T|-|	
+|11|-|H|-|T|
+
 what are possible attacks on block ciphers
 
 Exhaustive search attack: search all possible keys
