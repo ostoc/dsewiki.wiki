@@ -4,26 +4,29 @@ This wiki is related DSE study. You can find lecture notes, past exams, etc. her
 
 Because Openshift is changing to Openshift 3. The migration is too much work, we moved the wiki http://dsewiki-tudresden.rhcloud.com/ to Github. 
 
-[Previous Exam in German](ftp://ftp.ifsr.de/komplexpruef/)
-[Guide to Electives](https://www.dropbox.com/s/y5tey16un2ft3b4/electives.pdf?dl=0)
+* [Modules and Courses](https://tu-dresden.de/ing/informatik/sya/se/master-dse/module-und-lehrveranstaltungen)
+* [Previous Exam in German](ftp://ftp.ifsr.de/komplexpruef/)
+* [Guide to Electives](https://www.dropbox.com/s/y5tey16un2ft3b4/electives.pdf?dl=0)
 
 # Mandatory Modules
 
-## Systems Engineering
+**Systems Engineering**
 
 * [[System Engineering I]]
 * [[System Engineering II]]
 
-## Ubiquitous Systems
+**Ubiquitous Systems**
 
 * [[Distributed Systems]]
 * [[Mobile Communication and Computing]]
 
-## Transactional & Secure Platforms
+**Transactional & Secure Platforms**
+
 * [[Transactional Information Systems]]
 * [[Security and Cryptography I]]
 
-## System Design
+**System Design**
+
 * [[Design Patterns and Frameworks]]
 
 # Elective Modules
